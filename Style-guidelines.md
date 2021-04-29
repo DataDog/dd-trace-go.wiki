@@ -33,6 +33,29 @@ In general, identifier names in Go should be as succinct as possible (but not cr
     - ...
 2. Focus on readability over brevity. This means that the code must make the algorithm behind it easy to read, as opposed to reading out nicely in English. See [slide#7](https://talks.golang.org/2014/names.slide#7) vs [slide#8](https://talks.golang.org/2014/names.slide#8).
 
+## Imports
+
+
+On top of the general gofmt rules on imports, they should be also grouped by:
+1. Standard library import
+1. Local imports
+1. External imports
+
+For example:
+```golang
+import (
+	"context"
+	"net/http"
+	"net/http/httptest"
+
+	"gopkg.in/DataDog/dd-trace-go.v1/contrib/net/http"
+	"gopkg.in/DataDog/dd-trace-go.v1/ddtrace/mocktracer"
+
+	"github.com/gorilla/websocket"
+	"github.com/stretchr/testify/require"
+)
+```
+
 ## Tests
 
 1. Test names must generally be one word. In Go, the test name is more of an identifier, as opposed to a description of the test like in other languages. If one word is not possible, it's fine to use two, but use a dash (`-`) to separate instead of space.
