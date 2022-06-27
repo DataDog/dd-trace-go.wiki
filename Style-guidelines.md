@@ -32,7 +32,7 @@ In general, identifier names in Go should be as succinct as possible (but not cr
     - `buf` or `b` is a common name for a buffer
     - ...
 2. Focus on readability over brevity. This means that the code must make the algorithm behind it easy to read, as opposed to reading out nicely in English. See [slide#7](https://talks.golang.org/2014/names.slide#7) vs [slide#8](https://talks.golang.org/2014/names.slide#8).
-3. When declaring constants, try to group them logically based on their purpose. If they share the same use or are declarations of the same type, use a common prefix in the style of `(net/http).StatusCode` declarations where all are implemented using the `Status*` prefix.
+3. When declaring constants, try to group them logically based on their purpose. If they share the same use or are declarations of the same type, use a common prefix in the style of `(net/http).StatusCode` declarations where each constant is named using the `Status*` prefix.
 
 ## Imports
 
