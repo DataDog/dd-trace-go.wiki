@@ -82,6 +82,7 @@ Template:
 
 ### done
 - The issue is resolved. No further attention is required.
+- The issue should be closed.
 - The issue is a proposal/feature that has been done, in which case, add a comment:
 
 Template:
@@ -99,5 +100,10 @@ Template:
 Template:
 > We are closing this issue since it has gone stale.
 > If you still need help with this, please feel free to re-open the issue or file a new one.
+
+- The issue is a duplicate.
+
+Template:
+> We are closing this issue as a duplicate of [issue number]. Please follow progress there.
 
 An issue may be closed at any time, with a comment to indicate the reason for closure.
