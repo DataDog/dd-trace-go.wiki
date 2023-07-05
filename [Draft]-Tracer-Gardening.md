@@ -14,7 +14,7 @@ Before doing any gardening work, especially on the issue tracker, remember to fa
 
 Look at the badges on the [README.md](https://github.com/DataDog/dd-trace-go#readme) and investigate any test failures on the main branch. Forward failures in other teams' tests to them via #guild-dd-trace-go
 
-### Triage new bugs
+### Triage new issues
 
 Look at the [untriaged issues](https://github.com/DataDog/dd-trace-go/issues?q=is%3Aopen+is%3Aissue+-label%3Aprofiler+-label%3Aappsec+-label%3Aapm%3Aecosystems+-label%3Aneeds-fix+-label%3Afixed+-label%3Aquestion+-label%3Aproposal+-label%3Aproposal%2Faccepted+-label%3Aproposal%2Frejected+-label%3Ascheduled+-label%3Adone).
 
