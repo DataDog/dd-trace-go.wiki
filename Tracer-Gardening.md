@@ -8,7 +8,7 @@ This details how the tracer team performs "gardening" on the dd-trace-go reposit
 
 ## Gardening Tasks
 
-Before doing any gardening work, especially on the issue tracker, remember to familiarize yourself with the issues life-cycle, described here: [Handling Issues - Issue States](https://github.com/DataDog/dd-trace-go/wiki/HandlingIssues#issue-states).
+Before doing any gardening work, especially on the issue tracker, remember to familiarize yourself with the issues life-cycle, described here: [Handling Issues - Issue States](https://github.com/DataDog/dd-trace-go/wiki/Handling-Issues-(Go-Tracer)#issue-states).
 
 ### Fix red
 
@@ -27,7 +27,7 @@ While triaging the issue:
 * What team does this work belong to?
   * apply one of the team labels.
 
-When the issue has been triaged, if the work is for the `tracer` team, add an appropriate label per https://github.com/DataDog/dd-trace-go/wiki/%5BDraft%5D-Handling-Issues-(Go-Tracer)#issue-states to mark it as such.
+When the issue has been triaged, if the work is for the `tracer` team, add an appropriate label per https://github.com/DataDog/dd-trace-go/wiki/Handling-Issues-(Go-Tracer)#issue-states to mark it as such.
 
 ### Waiting For Info
 [Link](https://github.com/DataDog/dd-trace-go/issues?q=is%3Aopen+is%3Aissue+label%3Atracer+label%3Awaiting-for-info)
