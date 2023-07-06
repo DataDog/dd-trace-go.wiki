@@ -18,13 +18,13 @@ Issues should ideally be in exactly one of the following states, so when transfe
   - Someone must clean up the issue according to our [Contribution Guidelines](https://github.com/DataDog/dd-trace-go/blob/main/CONTRIBUTING.md#contributing), apply the `tracer` label, and move it into one of the other states.
 
 ### profiler
-- Transition an issue here for it to be handled by the profiler team.
+- Transition an issue here for it to be handled by the Profiling team.
 
 ### appsec
-- Transition an issue here for it to be handled by the appsec team.
+- Transition an issue here for it to be handled by the Application Security Management team.
 
 ### apm:ecosystems
-- Transition an issue here for it to be handled by the ecosystems team.
+- Transition an issue here if it's related to a tracing library integration (i.e. in `contrib/*`)
 
 ### needs-investigation
 - Is correctly formatted.
