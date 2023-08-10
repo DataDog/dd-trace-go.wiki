@@ -16,7 +16,7 @@ Look at the badges on the [README.md](https://github.com/DataDog/dd-trace-go#rea
 
 ### Triage new issues
 
-Look at the [untriaged issues](https://github.com/DataDog/dd-trace-go/issues?q=is%3Aopen+is%3Aissue+-label%3Aprofiler+-label%3Aappsec+-label%3Aapm%3Aecosystems+-label%3Aneeds-fix+-label%3Afixed+-label%3Aquestion+-label%3Aproposal+-label%3Aproposal%2Faccepted+-label%3Aproposal%2Frejected+-label%3Ascheduled+-label%3Adone).
+Look at the [untriaged issues](https://github.com/DataDog/dd-trace-go/issues?q=is%3Aopen+is%3Aissue+-label%3Aprofiler+-label%3Aappsec+-label%3Aneeds-fix+-label%3Afixed+-label%3Aquestion+-label%3Aproposal+-label%3Aproposal%2Faccepted+-label%3Aproposal%2Frejected+-label%3Ascheduled+-label%3Adone+-label%3Aapm%3Aecosystem+-label%3Atracer+).
 
 While triaging the issue:
 
