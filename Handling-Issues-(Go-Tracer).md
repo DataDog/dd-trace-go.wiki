@@ -14,7 +14,7 @@ Issues should ideally be in exactly one of the following states, so when transfe
 - The issue has been filed.
 - May not be correctly formatted (title, etc).
 - To transition out of this state, one of the following must happen:
-  - It must move into one of the other teams' states (`profiler`, `appsec`, `apm:ecosystem`), to let them handle it.
+  - It must move into one of the other teams' states (`profiler`, `appsec`, `apm:ecosystem`, `tracer`), to let them handle it.
   - Someone must clean up the issue according to our [Contribution Guidelines](https://github.com/DataDog/dd-trace-go/blob/main/CONTRIBUTING.md#contributing), apply the `tracer` label, and move it into one of the other states.
 
 ### profiler
@@ -25,6 +25,9 @@ Issues should ideally be in exactly one of the following states, so when transfe
 
 ### apm:ecosystems
 - Transition an issue here if it's related to a tracing library integration (i.e. in `contrib/*`)
+
+### tracer
+- Transition an issue here if it's related to the tracer (i.e. in `ddtrace/*`)
 
 ### needs-investigation
 - Is correctly formatted.
