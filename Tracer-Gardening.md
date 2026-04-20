@@ -4,7 +4,7 @@
 
 "Gardening" in open source projects refers to the background maintenance tasks done to keep the project healthy & growing & nice looking.
 
-This details how the tracer team performs "gardening" on the dd-trace-go repository.
+This details how the dd-trace-go team performs "gardening" on the dd-trace-go repository.
 
 ## Gardening Tasks
 
