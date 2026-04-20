@@ -16,7 +16,7 @@ Look at the [untriaged issues](https://github.com/DataDog/dd-trace-go/issues?q=s
 
 While triaging the issue:
 
-* is it a duplicate? Close it, moving to `done` state & leave an appropriate [comment from a template](https://github.com/DataDog/dd-trace-go/wiki/%5BDraft%5D-Handling-Issues-(Go-Tracer)#done). 
+* is it a duplicate? Close it with a comment explaining the close, moving to `done` state. 
 * is the subject the correct format?
   * If it is a bug, the title should start with the package path and a colon: "net/http: fix crash in Server during foo operation".
   * If it is a proposal, the title should be "proposal: [brief description of the proposed feature]".
